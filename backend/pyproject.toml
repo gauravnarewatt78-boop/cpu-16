@@ -1,0 +1,10 @@
+[project]
+name = "cpu16"
+version = "0.1.0"
+description = "A from-scratch 16-bit educational CPU emulator, assembler and debugger backend"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+addopts = "-q"
