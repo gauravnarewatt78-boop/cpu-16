@@ -1,0 +1,10 @@
+tools/
+backend/.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+node_modules/
+frontend/dist/
+.DS_Store
+.idea/
+.claude/
